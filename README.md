@@ -36,6 +36,7 @@ Practical tests are performed in my own home-lab environment, not on production 
 | [11 — PowerShell Threat Investigation](labs/11-powershell-threat-investigation.md) | SOC investigation and monitoring RCA | Simulated phishing triage, restoring PowerShell telemetry on AD-DC01, and validating built-in rule 91843 from endpoint to dashboard |
 | [12 — SOC Incident Reporting, Ticketing & Escalation](labs/12-soc-incident-reporting-escalation.md) | SOC communication and analyst development | Guided incident reporting, evidence timelines, severity justification, L2 handover and final disposition |
 | [13 — Mock SOC Shift & Independent Incident Investigation](labs/13-mock-soc-shift.md) | Concurrent alert triage and major incident correlation | Managing four simulated alerts, correlating privileged account compromise and ransomware, and preparing shift handover |
+| [14 — Phishing Email & Identity Compromise Investigation](labs/14-phishing-email-investigation.md) | Email and identity security (simulation) | SPF/DKIM/DMARC, MFA fatigue, account takeover, mailbox audit evidence, exfiltration and incident reporting |
 
 ## Analyst development — evidence of learning progression
 
@@ -43,7 +44,7 @@ I use feedback from each investigation to identify and practice specific develop
 
 **For employers:** Lab 12 includes my original responses, feedback, and clearly labeled coached revisions, including a sample L2 handover. It demonstrates responsiveness to feedback and transferable RTA escalation and RCA skills, not production SOC experience. Scores are subjective, task-specific coaching assessments rather than certifications or independent competency measurements.
 
-### Latest progression: Lab 13 — Mock SOC shift
+### Progression: Lab 13 — Mock SOC shift
 
 In [Lab 13](labs/13-mock-soc-shift.md), I managed four simulated alerts, closed two verified benign alerts and correlated two into one Critical major incident. I independently distinguished severity from urgency, prioritized an active ransomware threat over a partially contained incident, linked the incidents through a shared endpoint and unauthorized account, and recommended containment validation before recovery.
 
@@ -56,6 +57,10 @@ In [Lab 13](labs/13-mock-soc-shift.md), I managed four simulated alerts, closed 
 | Reporting | Identified correct handover priorities; continuing to improve completeness and technical precision |
 
 The write-up includes original responses, summarized early checkpoints, coaching feedback and a labeled assisted handover example. Qualitative AI coaching identified six independently demonstrated competencies at relevant checkpoints and five developing areas; feedback was provided between checkpoints. This is simulated training, not independent professional certification or production SOC experience.
+
+### Latest progression: Lab 14 — Phishing and identity compromise
+
+In [Lab 14](labs/14-phishing-email-investigation.md), I investigated a fictional phishing campaign involving two credential exposures, one confirmed account takeover and seven externally forwarded messages containing sensitive information. I applied email authentication concepts, selected authentication logs for investigation, shifted toward identity containment after feedback, and withheld an exfiltration conclusion until message trace evidence was supplied. My final report retained pending recovery and exposure assessment rather than recommending immediate closure. Next priorities are cumulative scope tracking, precise indicators, severity calibration and evidence-to-report verification. Original responses and assisted revisions are labeled separately; no live scans or production actions were performed.
 
 ## Featured investigation: PowerShell threat investigation and monitoring RCA
 
