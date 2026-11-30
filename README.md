@@ -37,6 +37,7 @@ Practical tests are performed in my own home-lab environment, not on production 
 | [12 — SOC Incident Reporting, Ticketing & Escalation](labs/12-soc-incident-reporting-escalation.md) | SOC communication and analyst development | Guided incident reporting, evidence timelines, severity justification, L2 handover and final disposition |
 | [13 — Mock SOC Shift & Independent Incident Investigation](labs/13-mock-soc-shift.md) | Concurrent alert triage and major incident correlation | Managing four simulated alerts, correlating privileged account compromise and ransomware, and preparing shift handover |
 | [14 — Phishing Email & Identity Compromise Investigation](labs/14-phishing-email-investigation.md) | Email and identity security (simulation) | SPF/DKIM/DMARC, MFA fatigue, account takeover, mailbox audit evidence, exfiltration and incident reporting |
+| [15 — Wireshark Network Traffic Analysis](labs/15-wireshark-network-traffic-analysis.md) | Network analysis and simulated SOC correlation | Live capture, display filters, DNS, TCP handshakes, directional traffic analysis and suspected exfiltration reporting |
 
 ## Analyst development — evidence of learning progression
 
@@ -58,9 +59,13 @@ In [Lab 13](labs/13-mock-soc-shift.md), I managed four simulated alerts, closed 
 
 The write-up includes original responses, summarized early checkpoints, coaching feedback and a labeled assisted handover example. Qualitative AI coaching identified six independently demonstrated competencies at relevant checkpoints and five developing areas; feedback was provided between checkpoints. This is simulated training, not independent professional certification or production SOC experience.
 
-### Latest progression: Lab 14 — Phishing and identity compromise
+### Progression: Lab 14 — Phishing and identity compromise
 
 In [Lab 14](labs/14-phishing-email-investigation.md), I investigated a fictional phishing campaign involving two credential exposures, one confirmed account takeover and seven externally forwarded messages containing sensitive information. I applied email authentication concepts, selected authentication logs for investigation, shifted toward identity containment after feedback, and withheld an exfiltration conclusion until message trace evidence was supplied. My final report retained pending recovery and exposure assessment rather than recommending immediate closure. Next priorities are cumulative scope tracking, precise indicators, severity calibration and evidence-to-report verification. Original responses and assisted revisions are labeled separately; no live scans or production actions were performed.
+
+### Latest progression: Lab 15 — Wireshark network analysis
+
+In [Lab 15](labs/15-wireshark-network-traffic-analysis.md), I captured live network traffic on my own host, practiced display filters, DNS correlation, TCP handshakes and directional conversation statistics, then correlated fictional network and Windows authentication evidence in a guided SOC investigation. I improved source/destination identification and retained High severity after containment coaching. My original report and AI-assisted revision are separately labeled. My next priorities are directional accuracy, cumulative evidence tracking and consistent separation of confirmed access from suspected data exfiltration. No actual attack or data theft was established.
 
 ## Featured investigation: PowerShell threat investigation and monitoring RCA
 
@@ -121,6 +126,7 @@ The exercise also involved troubleshooting a disconnected agent. I checked servi
 - Wazuh agent configuration and File Integrity Monitoring
 - Windows and Linux troubleshooting
 - Network/service diagnostics and log review
+- Wireshark packet capture, display filtering, DNS and TCP handshake analysis, and directional traffic statistics
 - Evidence-based investigation notes and alert disposition
 - Clear documentation of findings, limitations, and next steps
 - Structured SOC incident tickets, evidence timelines, L2 escalation and incident disposition (simulated exercises)
