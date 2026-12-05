@@ -13,6 +13,7 @@ My professional background is in real-time workforce monitoring, where I work wi
 | VMware Workstation Pro | Virtualized lab environment |
 | Rocky Linux 9.5 | Wazuh manager host |
 | Wazuh | Security event monitoring, alert investigation, and File Integrity Monitoring (FIM) |
+| Splunk Enterprise on Ubuntu Server | SPL searches, scheduled detection and authentication dashboards |
 | Windows Server 2022 | Monitored endpoint running the Wazuh agent |
 | Windows Event Viewer and PowerShell | Event validation and endpoint troubleshooting |
 | Linux service and network tools | Checking processes, service status, logs, and listening ports |
@@ -39,6 +40,8 @@ Practical tests are performed in my own home-lab environment, not on production 
 | [14 — Phishing Email & Identity Compromise Investigation](labs/14-phishing-email-investigation.md) | Email and identity security (simulation) | SPF/DKIM/DMARC, MFA fatigue, account takeover, mailbox audit evidence, exfiltration and incident reporting |
 | [15 — Wireshark Network Traffic Analysis](labs/15-wireshark-network-traffic-analysis.md) | Network analysis and simulated SOC correlation | Live capture, display filters, DNS, TCP handshakes, directional traffic analysis and suspected exfiltration reporting |
 
+| [16 — Splunk Authentication Monitoring](labs/16-splunk-authentication-monitoring.md) | SIEM deployment, SPL and detection engineering | Linux troubleshooting, Windows telemetry, scheduled alert configuration, dashboard RCA and positive/negative validation |
+
 ## Analyst development — evidence of learning progression
 
 I use feedback from each investigation to identify and practice specific development areas. In [Lab 12](labs/12-soc-incident-reporting-escalation.md), I focused on the technical communication gaps identified in Lab 11. My initial summary scored 60/100, my evidence timeline 85/100, and my structured L2 escalation 89/100 under informal AI coaching rubrics. I demonstrated more complete reporting, clearer uncertainty, and separation of completed and pending containment actions. Severity calibration remains a development priority.
@@ -63,9 +66,13 @@ The write-up includes original responses, summarized early checkpoints, coaching
 
 In [Lab 14](labs/14-phishing-email-investigation.md), I investigated a fictional phishing campaign involving two credential exposures, one confirmed account takeover and seven externally forwarded messages containing sensitive information. I applied email authentication concepts, selected authentication logs for investigation, shifted toward identity containment after feedback, and withheld an exfiltration conclusion until message trace evidence was supplied. My final report retained pending recovery and exposure assessment rather than recommending immediate closure. Next priorities are cumulative scope tracking, precise indicators, severity calibration and evidence-to-report verification. Original responses and assisted revisions are labeled separately; no live scans or production actions were performed.
 
-### Latest progression: Lab 15 — Wireshark network analysis
+### Progression: Lab 15 — Wireshark network analysis
 
 In [Lab 15](labs/15-wireshark-network-traffic-analysis.md), I captured live network traffic on my own host, practiced display filters, DNS correlation, TCP handshakes and directional conversation statistics, then correlated fictional network and Windows authentication evidence in a guided SOC investigation. I improved source/destination identification and retained High severity after containment coaching. My original report and AI-assisted revision are separately labeled. My next priorities are directional accuracy, cumulative evidence tracking and consistent separation of confirmed access from suspected data exfiltration. No actual attack or data theft was established.
+
+### Latest progression: Lab 16 — Splunk authentication monitoring
+
+In [Lab 16](labs/16-splunk-authentication-monitoring.md), I deployed Splunk Enterprise, configured a dedicated Linux service account, investigated infrastructure and installer issues, practiced SPL, and built a six-panel Windows authentication dashboard. A controlled test returned one qualifying row of five failures; the row expired while 21 historical failures remained visible. The original failure mechanism remains unconfirmed. Original, revised and AI-coached reports are separately labeled, with evidence and configuration limitations. Next priorities are technical precision and evidence traceability.
 
 ## Featured investigation: PowerShell threat investigation and monitoring RCA
 
@@ -127,6 +134,7 @@ The exercise also involved troubleshooting a disconnected agent. I checked servi
 - Windows and Linux troubleshooting
 - Network/service diagnostics and log review
 - Wireshark packet capture, display filtering, DNS and TCP handshake analysis, and directional traffic statistics
+- Splunk SPL, scheduled alert configuration, Dashboard Studio and detection validation
 - Evidence-based investigation notes and alert disposition
 - Clear documentation of findings, limitations, and next steps
 - Structured SOC incident tickets, evidence timelines, L2 escalation and incident disposition (simulated exercises)
